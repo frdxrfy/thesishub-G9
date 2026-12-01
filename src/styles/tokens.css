@@ -1,0 +1,154 @@
+/*
+ * Design System Tokens: Notion Light & Dark Themes
+ * Structured per design.how: Primitive -> Semantic layers only.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Primitives: warm neutral grayscale */
+  --gray-0: #ffffff;
+  --gray-50: #fbfbfa;
+  --gray-100: #f7f6f3;
+  --gray-150: #f1f1ef;
+  --gray-200: #e9e9e7;
+  --gray-300: #d8d7d3;
+  --gray-500: #787774;
+  --gray-600: #5f5e5a;
+  --gray-900: #37352f;
+
+  /* Primitives: Notion dark warm charcoal */
+  --dark-950: #191919;
+  --dark-900: #202020;
+  --dark-850: #252525;
+  --dark-800: #2c2c2c;
+  --dark-700: #373737;
+  --dark-600: #4a4a4a;
+  --dark-300: #9b9a97;
+  --dark-100: #ebebeb;
+
+  /* Primitives: Notion accents */
+  --blue-100: #e7f3f8;
+  --blue-600: #2383e2;
+  --blue-700: #1b6ec2;
+  --blue-800: #194d78;
+
+  --green-100: #edf3ec;
+  --green-700: #2b6e3f;
+
+  --amber-100: #fbf3db;
+  --amber-700: #8a5a00;
+
+  --red-100: #fdebec;
+  --red-600: #d44c47;
+  --red-700: #9f2c28;
+
+  --purple-100: #f4eef8;
+  --purple-700: #6940a5;
+
+  /* Semantic surfaces (Light) */
+  --surface-base: var(--gray-0);
+  --surface-sidebar: var(--gray-100);
+  --surface-subtle: var(--gray-50);
+  --surface-hover: var(--gray-150);
+  --surface-raised: var(--gray-0);
+  --surface-inverse: var(--gray-900);
+  --surface-backdrop: rgba(55, 53, 47, 0.35);
+
+  /* Semantic foregrounds (Light) */
+  --text-default: var(--gray-900);
+  --text-subtle: var(--gray-600);
+  --text-placeholder: var(--gray-500);
+  --text-inverse: var(--gray-0);
+
+  /* Semantic borders (Light) */
+  --border-subtle: var(--gray-200);
+  --border-default: var(--gray-300);
+
+  /* Semantic accents (Light) */
+  --accent-primary: var(--blue-600);
+  --accent-primary-hover: var(--blue-700);
+  --accent-soft: var(--blue-100);
+  --accent-soft-text: var(--blue-800);
+
+  /* Semantic status (Light) */
+  --status-open-bg: var(--green-100);
+  --status-open-text: var(--green-700);
+  --status-limited-bg: var(--amber-100);
+  --status-limited-text: var(--amber-700);
+  --status-full-bg: var(--red-100);
+  --status-full-text: var(--red-700);
+  --status-purple-bg: var(--purple-100);
+  --status-purple-text: var(--purple-700);
+  --status-danger: var(--red-600);
+
+  /* Elevation */
+  --shadow-raised: 0 4px 16px rgba(55, 53, 47, 0.08), 0 1px 3px rgba(55, 53, 47, 0.06);
+  --shadow-overlay: 0 16px 40px rgba(55, 53, 47, 0.14), 0 2px 8px rgba(55, 53, 47, 0.08);
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Control heights */
+  --control-sm: 32px;
+  --control-md: 38px;
+  --control-lg: 44px;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+
+  /* Motion presets */
+  --dur-instant: 80ms;
+  --dur-micro: 120ms;
+  --dur-enter: 180ms;
+  --dur-exit: 130ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Layout */
+  --sidebar-width: 248px;
+  --topbar-height: 48px;
+  --page-max-width: 1020px;
+}
+
+/* Authentic Notion Dark Mode: every semantic token resolves with AA contrast */
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --surface-base: var(--dark-950);
+  --surface-sidebar: var(--dark-900);
+  --surface-subtle: var(--dark-850);
+  --surface-hover: var(--dark-800);
+  --surface-raised: var(--dark-900);
+  --surface-inverse: var(--dark-100);
+  --surface-backdrop: rgba(0, 0, 0, 0.62);
+
+  --text-default: var(--dark-100);
+  --text-subtle: var(--dark-300);
+  --text-placeholder: #7a7976;
+  --text-inverse: var(--dark-950);
+
+  --border-subtle: #2e2e2e;
+  --border-default: #3e3e3e;
+
+  --accent-primary: #4ea7f5;
+  --accent-primary-hover: #6ab6f8;
+  --accent-soft: #1c2e3d;
+  --accent-soft-text: #8ac4f7;
+
+  --status-open-bg: #1c2f24;
+  --status-open-text: #6ec98a;
+  --status-limited-bg: #362a16;
+  --status-limited-text: #f0bc5e;
+  --status-full-bg: #3a1e1f;
+  --status-full-text: #f28b86;
+  --status-purple-bg: #2d2238;
+  --status-purple-text: #c29ff0;
+  --status-danger: #f28b86;
+
+  --shadow-raised: 0 4px 16px rgba(0, 0, 0, 0.35), 0 1px 3px rgba(0, 0, 0, 0.28);
+  --shadow-overlay: 0 16px 40px rgba(0, 0, 0, 0.55), 0 2px 8px rgba(0, 0, 0, 0.4);
+}

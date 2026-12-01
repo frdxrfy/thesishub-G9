@@ -1,0 +1,27 @@
+{
+  "name": "ThesisHub",
+  "title": "TH Architectural Bridge",
+  "idea": "A Swiss-grid T and H monogram joined by a bridge bar representing a student connecting to a research lab.",
+  "grid": 48,
+  "mark": [
+    { "shape": "rect", "x": 6, "y": 8, "w": 24, "h": 8, "r": 1.5 },
+    { "shape": "rect", "x": 14, "y": 14, "w": 8, "h": 26, "r": 1.5 },
+    { "shape": "rect", "x": 34, "y": 8, "w": 8, "h": 32, "r": 1.5 },
+    { "shape": "rect", "x": 25, "y": 21, "w": 11, "h": 7, "r": 1.5, "fill": "accent" }
+  ],
+  "wordmark": { "text": "ThesisHub", "font": "Inter", "weight": 600, "tracking": -20 },
+  "palette": {
+    "ink": "#37352f",
+    "paper": "#ffffff",
+    "accent": "#2383e2",
+    "neutral": "#787774",
+    "tint": "#f7f6f3"
+  },
+  "darkPalette": {
+    "ink": "#ebebeb",
+    "paper": "#191919",
+    "accent": "#529cca",
+    "neutral": "#9b9a97",
+    "tint": "#202020"
+  }
+}
