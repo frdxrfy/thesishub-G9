@@ -549,7 +549,7 @@ export default function App() {
           {persona.name} · {persona.programme}
         </div>
         <div className="border-t border-[var(--border-subtle)] px-1 pt-1.5 text-[10px] text-[var(--text-placeholder)]">
-          Prototype by Ferdinando Giordano
+          Team G9 · Prototype by Ferdinando Giordano
         </div>
       </div>
     </div>
