@@ -78,7 +78,7 @@ export default function App() {
     return 'light'
   })
 
-  const [personaId, setPersonaId] = useState<PersonaId>('elena')
+  const [personaId, setPersonaId] = useState<PersonaId>('sofia')
   const [section, setSection] = useState<WorkspaceSection>('matcher')
   const [mobileNavOpen, setMobileNavOpen] = useState(false)
   const [desktopSidebarOpen, setDesktopSidebarOpen] = useState(true)
@@ -90,24 +90,24 @@ export default function App() {
 
   // Start clean so Ask & Match builds progressively through user requests
   const [queryByPersona, setQueryByPersona] = useState<Record<PersonaId, string>>({
-    elena: '',
-    lea: '',
+    sofia: '',
+    nina: '',
   })
   const [activeQueryByPersona, setActiveQueryByPersona] = useState<Record<PersonaId, string>>({
-    elena: '',
-    lea: '',
+    sofia: '',
+    nina: '',
   })
   const [shortlistsByPersona, setShortlistsByPersona] = useState<Record<PersonaId, string[]>>({
-    elena: PERSONAS.elena.defaultShortlistIds,
-    lea: PERSONAS.lea.defaultShortlistIds,
+    sofia: PERSONAS.sofia.defaultShortlistIds,
+    nina: PERSONAS.nina.defaultShortlistIds,
   })
   const [outreachByPersona, setOutreachByPersona] = useState<Record<PersonaId, OutreachRequest[]>>({
-    elena: PERSONAS.elena.defaultOutreach,
-    lea: PERSONAS.lea.defaultOutreach,
+    sofia: PERSONAS.sofia.defaultOutreach,
+    nina: PERSONAS.nina.defaultOutreach,
   })
   const [pdfsByPersona, setPdfsByPersona] = useState<Record<PersonaId, UploadedPdfDoc[]>>({
-    elena: [],
-    lea: [],
+    sofia: [],
+    nina: [],
   })
 
   const [timelineSteps, setTimelineSteps] = useState<TimelineStep[]>(INITIAL_TIMELINE)
@@ -525,7 +525,7 @@ export default function App() {
           role="group"
           aria-label="Switch demo student persona"
         >
-          {(['elena', 'lea'] as PersonaId[]).map((pid) => {
+          {(['sofia', 'nina'] as PersonaId[]).map((pid) => {
             const p = PERSONAS[pid]
             const selected = personaId === pid
             return (
@@ -685,8 +685,8 @@ export default function App() {
 
             <button
               type="button"
-              onClick={() => setPersonaId(personaId === 'elena' ? 'lea' : 'elena')}
-              title="Switch demo persona between Elena Novak and Lea Keller"
+              onClick={() => setPersonaId(personaId === 'sofia' ? 'nina' : 'sofia')}
+              title="Switch demo persona between Sofia Rossi and Nina Weber"
               className="inline-flex h-[var(--control-sm)] items-center gap-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--surface-subtle)] px-2 text-xs font-medium text-[var(--text-default)]"
             >
               <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[var(--accent-soft)] text-[10px] font-semibold text-[var(--accent-soft-text)]">

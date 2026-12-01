@@ -168,7 +168,7 @@ export interface PeerContact {
   responseStyle: string
 }
 
-export type PersonaId = 'elena' | 'lea'
+export type PersonaId = 'sofia' | 'nina'
 
 export interface PersonaProfile {
   id: PersonaId

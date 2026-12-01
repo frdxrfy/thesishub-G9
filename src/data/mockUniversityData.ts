@@ -810,15 +810,15 @@ export const SYNCED_BONUS_TOPICS: ThesisTopic[] = [
   },
 ]
 
-export const PERSONAS: Record<'elena' | 'lea', PersonaProfile> = {
-  elena: {
-    id: 'elena',
-    name: 'Elena Novak',
+export const PERSONAS: Record<'sofia' | 'nina', PersonaProfile> = {
+  sofia: {
+    id: 'sofia',
+    name: 'Sofia Rossi',
     age: 24,
     programme: 'MSc AI',
     semester: '3rd sem',
     university: 'USI Lugano',
-    avatarInitials: 'EN',
+    avatarInitials: 'SR',
     broadInterest: 'LLMs and medical data',
     suggestedQueries: [
       'LLMs and medical data',
@@ -830,7 +830,7 @@ export const PERSONAS: Record<'elena' | 'lea', PersonaProfile> = {
     defaultShortlistIds: ['topic-llm-ehr-hallucination', 'topic-eth-fair-multimodal'],
     defaultOutreach: [
       {
-        id: 'out-elena-1',
+        id: 'out-sofia-1',
         topicId: 'topic-llm-ehr-hallucination',
         teamId: 'idsia-med-ai',
         professorName: 'Prof. Davide Moretti',
@@ -852,14 +852,14 @@ export const PERSONAS: Record<'elena' | 'lea', PersonaProfile> = {
       },
     ],
   },
-  lea: {
-    id: 'lea',
-    name: 'Lea Keller',
+  nina: {
+    id: 'nina',
+    name: 'Nina Weber',
     age: 23,
     programme: 'MSc Digital Business',
     semester: '2nd sem',
     university: 'USI Lugano',
-    avatarInitials: 'LK',
+    avatarInitials: 'NW',
     broadInterest: 'Sustainability, digital business and AI',
     suggestedQueries: [
       'Sustainability, digital business and AI',
@@ -871,7 +871,7 @@ export const PERSONAS: Record<'elena' | 'lea', PersonaProfile> = {
     defaultShortlistIds: ['topic-esg-ai-smes', 'topic-ai-greenwashing-comm'],
     defaultOutreach: [
       {
-        id: 'out-lea-1',
+        id: 'out-nina-1',
         topicId: 'topic-esg-ai-smes',
         teamId: 'usi-imo',
         professorName: 'Prof. Stefano Marchetti',

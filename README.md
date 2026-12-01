@@ -1,6 +1,6 @@
 # ThesisHub — Master's Thesis Topic & Supervisor Workspace
 
-A Notion-inspired, responsive UI/UX prototype grounded in **Group 09's Interim Report** (WAAD themes, barriers `B1`–`B10`, 21 interaction design requirements, and primary personas **Elena Novak** and **Lea Keller**).
+A Notion-inspired, responsive UI/UX prototype by **Team G9 (Group 09)** grounded in WAAD themes, barriers `B1`–`B10`, and 21 interaction design requirements.
 
 ## Key Features
 
@@ -11,7 +11,7 @@ A Notion-inspired, responsive UI/UX prototype grounded in **Group 09's Interim R
 - **Interactive Campus & Swiss Map**: Switch between an interactive **USI Lugano Campus Map** (Campus Ovest & Campus Est buildings/labs) and the **Swiss Partner Network** (Lugano, ETH Zurich, EPFL).
 - **Outreach Tracker & Quick Questions**: Structured contact composer with lab-specific etiquette tips, status tracking (`Draft` / `Sent` / `Read` / `Accepted` / `Declined`), and low-friction quick questions.
 - **Thesis Guide Pages**: Concrete-date **Timeline & Deadlines** (with `.ics` calendar export and contextual university services), verified **Rules & Formats** FAQ, and opt-in **Peers & Past Theses**.
-- **Demo Persona Switcher**: Flip between **Elena Novak** (MSc AI, USI) and **Lea Keller** (Interdisciplinary MSc) directly from the sidebar or top bar.
+- **Demo Persona Switcher**: Flip between **Sofia Rossi** (MSc AI, USI) and **Nina Weber** (Interdisciplinary MSc) directly from the sidebar or top bar.
 
 ## Run Locally
 
